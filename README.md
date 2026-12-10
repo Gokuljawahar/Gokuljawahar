@@ -5,7 +5,7 @@
 </picture>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=760&lines=Building+multi-agent+systems+with+LangGraph+%26+MCP;Code+knowledge+graphs+for+legacy+modernization;6+hackathon+builds+shipped+in+one+month+%F0%9F%9A%80;Turning+business+problems+into+AI+PoCs+%E2%86%92+delivery" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=760&lines=Building+multi-agent+systems+with+LangGraph+%26+MCP;Code+knowledge+graphs+for+legacy+modernization;9+hackathon+builds+in+two+months+%F0%9F%9A%80;Turning+business+problems+into+AI+PoCs+%E2%86%92+delivery" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -30,18 +30,23 @@
 
 ---
 
-## 🚀 Hackathon Season — Nov 2026
+## 🚀 Hackathon Season — Nov–Dec 2026
 
-Six builds across six hackathons in one month, mostly solo.
+Nine builds in two months, mostly solo. Status as of 10 Dec 2026.
 
 | Build | Hackathon | What it is | Status |
 |---|---|---|---|
 | ☕ **[VibeCup × TableMatch](https://github.com/Gokuljawahar/builderpop)** | Hack2skill Builder Pop-Up: Chennai | AI café companion on Google Cloud | ✅ Submitted |
-| 📦 **[Care Package](https://github.com/Gokuljawahar/care-package)** | Reddit Game of the Day (Devvit) | Daily apocalypse game where the community decides which gift crates are Trojan horses. Play at r/CarePackageGame | ✅ Submitted |
+| 📦 **[Care Package](https://github.com/Gokuljawahar/care-package)** | Reddit Game of the Day (Devvit) · Meta Horizon Creator Competition | Daily apocalypse game where the community decides which gift crates are Trojan horses. Play at r/CarePackageGame. Now being reworked as a mobile survival game for Meta Horizon | ✅ Submitted (Reddit) · 🛠️ Meta Horizon build |
 | 🧠 **KnowShip** | Atlassian Codegeist 2026 | Forge + Rovo app so devs don't ship code they don't understand | 🛠️ Building |
 | 🧪 **[legacy-alchemy](https://github.com/Gokuljawahar/legacy-alchemy)** | Kiroween 2026 (Skeleton Crew) | Legacy-modernization skeleton built with Kiro | 🛠️ Building |
 | 🏠 **[LivingPlus](https://github.com/Gokuljawahar/livingplus)** | Google #BuildHybridAI · Hack2skill Build 2036 · Google Startup Buildathon | Living platform for people moving to the city: AI photo-based maintenance tickets for residents, plus an owner/manager console. Hybrid on-device/cloud AI via Firebase AI Logic | 🛠️ Building |
-| ☁️ **Up next** | Cloud9 × JetBrains: Sky's The Limit | Event mini-game | 🗓️ Jan 2027 |
+| ⏱️ **[Deadline CI](https://github.com/Gokuljawahar/deadline-ci)** | QNX Global Hackathon | Unit tests for time: timing contracts checked on every pull request, on QNX | 🛠️ Building |
+| 📈 **[The Booth](https://github.com/Gokuljawahar/the-booth)** | CoinGecko API × Superteam Solana Hackathon (Analytics, Data & Media) | Live AI market broadcast built on the CoinGecko API. Next.js + TypeScript | 🛠️ Building · due 15 Dec |
+| 🧭 **ProofPath** | RDevX Build 2026 (Brand Experience) | Lets prospective customers test AI-assisted engineering claims one inspectable proof at a time | ⏳ Due 10 Dec |
+| 🎯 **[Shotcaller](https://github.com/Gokuljawahar/c9-booth-game)** | Cloud9 × JetBrains: Sky's The Limit | Event mini-game: read a minimap flash, call where the enemies hit. Phaser + TypeScript + Vite | 🛠️ Started · due 13 Jan 2027 |
+
+Also registered: Innodata AI Hackathon · Kaggle Generalist Gaming Agent · Cognizant Open Agentic Web Challenge.
 
 ---
 
@@ -91,6 +96,7 @@ Six builds across six hackathons in one month, mostly solo.
 ![Reddit Devvit](https://img.shields.io/badge/Reddit_Devvit-FF4500?style=flat-square&logo=reddit&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 ![Figma Make](https://img.shields.io/badge/Figma_Make-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![CoinGecko API](https://img.shields.io/badge/CoinGecko_API-8DC63F?style=flat-square&logo=coingecko&logoColor=white)
 
 **Full-Stack**
 
@@ -99,6 +105,8 @@ Six builds across six hackathons in one month, mostly solo.
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Phaser](https://img.shields.io/badge/Phaser-8A2BE2?style=flat-square&logo=phaser&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)

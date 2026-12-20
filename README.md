@@ -36,9 +36,9 @@ Eight builds in two months, mostly solo. Status as of 20 Dec 2026.
 
 | Build | Hackathon | What it is | Status |
 |---|---|---|---|
-| 🤖 **VibeCheck AI** | RDevX Build 2026 (internal) | Internal hackathon entry | 🥉 3rd Prize |
+| 🤖 **VibeCheck AI** | RDevX Build 2026 (Relevantz internal hackathon, not a public event) | Built for the in-house RDevX hackathon run within Relevantz | 🥉 3rd Prize |
 | ☕ **[VibeCup × TableMatch](https://github.com/Gokuljawahar/builderpop)** | Hack2skill Builder Pop-Up: Chennai | AI café companion on Google Cloud | ✅ Submitted |
-| 📦 **[Care Package](https://github.com/Gokuljawahar/care-package)** | Reddit Game of the Day (Devvit) · Meta Horizon Creator Competition | Daily apocalypse game where the community decides which gift crates are Trojan horses. Play at r/CarePackageGame. Being reworked as a mobile survival game for Meta Horizon | ✅ Submitted (Reddit) · ⏳ Pending (Meta Horizon) |
+| 📦 **[Care Package](https://github.com/Gokuljawahar/care-package)** | Reddit Game of the Day (Devvit) | Daily apocalypse game where the community decides which gift crates are Trojan horses. Play at r/CarePackageGame. | ✅ Submitted |
 | 🧠 **KnowShip** | Atlassian Codegeist 2026 | Forge + Rovo app so devs don't ship code they don't understand | ✅ Submitted |
 | 🏠 **[LivingPlus](https://github.com/Gokuljawahar/livingplus)** | Google #BuildHybridAI · Hack2skill Build 2036 · Google Startup Buildathon | Living platform for people moving to the city: AI photo-based maintenance tickets for residents, plus an owner/manager console. Hybrid on-device/cloud AI via Firebase AI Logic | ✅ Submitted |
 | ⏱️ **[Deadline CI](https://github.com/Gokuljawahar/deadline-ci)** | QNX Global Hackathon | Unit tests for time: timing contracts checked on every pull request, on QNX | ✅ Submitted |
@@ -178,7 +178,7 @@ Also registered: Innodata AI Hackathon · Kaggle Generalist Gaming Agent · Cogn
 
 | | |
 |---|---|
-| 🥉 **RDevX Build 2026 — 3rd Prize** | VibeCheck AI |
+| 🥉 **RDevX Build 2026 — 3rd Prize** | VibeCheck AI (Relevantz internal hackathon) |
 | 🥉 **RDevX Build 2025 — 3rd Prize** | SmartContext, enterprise RAG platform |
 | 🥈 **RDevX Thought 2025 — 2nd Prize** | AI-powered cross-functional project-intelligence proposal |
 | 🎤 **RDevX Voice** | Finalist |

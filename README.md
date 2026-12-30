@@ -11,12 +11,12 @@
 ⏺ Read(~/gokul/profile.md)
   ⎿  Read 3.5 years of history
 
-⏺ Gokul is an AI Engineer at Relevantz (AI Engineering Practice Office).
+⏺ Gokul is an AI Engineer at Relevantz, in the AI practice team.
   Started in full-stack, now builds agentic systems, knowledge graphs
   and enterprise RAG with client teams.
 
   • Based in:  Chennai, India
-  • Stack:     LangGraph + MCP · Neo4j · LlamaIndex · Bedrock · LangSmith
+  • Stack:     LangGraph + MCP · Neo4j · LlamaIndex · Bedrock
   • Shipped:   PHP → NestJS modernization of a 500+ API SaaS,
                done in about 6 months against a plan of about a year
   • Awards:    VibeCheck AI, RDevX Build Award 2026
@@ -113,6 +113,8 @@ Mostly solo. Status as of 30 Dec 2026.
 | Build | Hackathon | What it is |
 |---|---|---|
 | **[Last Rites](https://github.com/Gokuljawahar/last-rites)** | IRYS Prove & Build | Hunts for proof that a "dead" legacy endpoint is still needed, then opens the removal pull request or refuses. [Evidence](https://gokuljawahar.github.io/last-rites/) |
+| **[Twin Check](https://github.com/Gokuljawahar/twin-check)** | virtax Holiday Hackathon | Finds "random" values that repeat across cloned machines, and the memory behind them. [Demo](https://youtu.be/Kcko-7yzHkw) |
+| **[Open or Pass](https://w.run/fierceyeti170/care-package-whiteout)** | RUN Snow Surprise game jam | Eight strangers, one killer: open the gift or pass it on. Play solo or online with friends |
 | **[Docs Drift Fixer](https://github.com/Gokuljawahar/night-shift-docs-drift)** | WeMakeDevs Night Shift | Overnight agents that keep docs in line with code. One 6 h 44 min run: 100 mismatches found, 65 pull requests merged. [Demo](https://youtu.be/D-BVjOHBMbk) |
 | **[Fair Sample](https://github.com/Gokuljawahar/fair-sample)** | Stellar Hacks: Full Orbit | Buyers pay for a random sample of labelled data, then unlock the rest or never get it. [Try it](https://gokuljawahar.github.io/fair-sample/) |
 | **[Tax Jar](https://github.com/Gokuljawahar/bytex/tree/tax-jar/examples/community/gokuljawahar-tax-jar)** | Bytex Trading Engine | An honest failed experiment: how often a trader in India owes more crypto tax than they earned |
@@ -122,7 +124,8 @@ Mostly solo. Status as of 30 Dec 2026.
 | **[KnowShip](https://github.com/Gokuljawahar/knowship)** | Atlassian Codegeist 2026 | Forge + Rovo app so developers don't ship code they don't understand |
 | **[Care Package](https://github.com/Gokuljawahar/care-package)** | Reddit Game of the Day | Daily apocalypse game where the community decides which gift crates are Trojan horses. [Play](https://www.reddit.com/r/CarePackageGame) |
 | **[VibeCup × TableMatch](https://github.com/Gokuljawahar/builderpop)** | Hack2skill Builder Pop-Up: Chennai | AI café companion on Google Cloud |
-| **[LivingPlus](https://github.com/Gokuljawahar/livingplus)** | Google #BuildHybridAI · Hack2skill Build 2036 · Google Startup Buildathon | Living platform for people moving to the city, with hybrid on-device and cloud AI |
+| **[LivingPlus](https://github.com/Gokuljawahar/livingplus)** | Google #BuildHybridAI · Hack2skill Build 2036 · Google Startup Buildathon | Living platform for people moving to the city, with hybrid on-device and cloud AI. Shortlisted for the Chennai City Buildathon |
+| **[KYR (Know Your Right)](https://github.com/dev-rahulsakthi/kyr-know-your-right)** | India Runs on Voice (Scaler × Wispr Flow) | Voice-first legal information in five Indian languages, built with a team. Reached the Bangalore finale |
 
 ### 🔨 Building
 
@@ -134,7 +137,6 @@ Mostly solo. Status as of 30 Dec 2026.
 | **[Ghost Aim](https://github.com/Gokuljawahar/c9-booth-game)** | Cloud9 × JetBrains: Sky's The Limit | Booth aim game where a pro's recorded crosshair plays next to yours |
 | **[Last Pot](https://github.com/Gokuljawahar/last-pot)** | BNB Privacy Hackathon | When a company shuts down, everyone is paid the same percentage, privately. [Try it](https://gokuljawahar.github.io/last-pot/) |
 | **[Rain Date](https://github.com/Gokuljawahar/open-agentic-web-challenge)** | Cognizant Open Agentic Web Challenge | Moves a wedding date with every supplier at once, or with none |
-| **[Twin Check](https://github.com/Gokuljawahar/twin-check)** | virtax Holiday Hackathon | Finds "random" values that repeat across cloned machines, and the memory behind them |
 
 ### 🌱 Open source
 
@@ -248,6 +250,7 @@ Mostly solo. Status as of 30 Dec 2026.
 - 🥉 **RDevX Build 2025, 3rd Prize**: SmartContext
 - 🥈 **RDevX Thought 2025, 2nd Prize**
 - 🎤 **RDevX Voice**: finalist
+- 🎙️ **India Runs on Voice** (Scaler × Wispr Flow): reached the Bangalore finale with KYR
 - 🌟 **Client recognition** from a client's Director of Engineering for AI-driven API and UI test automation
 - 🧑‍🏫 **Ignit AI Champions**: ran knowledge-sharing sessions as a subject matter expert
 

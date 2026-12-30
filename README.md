@@ -1,43 +1,45 @@
-<!-- Edit the text between the ``` marks below. It is plain text, so what you type is what shows. -->
+<!-- Terminal: edit any text between the tags. Colours: orange #D97757, green #4EBA65, grey #999999. Only the parts inside $\color{...}$ are coloured. -->
 
-```text
-✻ Welcome to gokul.code!
+<table><tr><td>
 
-  /help for help, /contact to start a conversation
-  cwd: /home/gokul/relevantz/aipo
+$\color{#D97757}{\texttt{✻}}$ <samp>Welcome to</samp> $\color{#D97757}{\texttt{𝚐𝚘𝚔𝚞𝚕.𝚌𝚘𝚍𝚎}}$<samp>!</samp>
 
-> who is gokul? keep it short, they're busy
+<samp>/help for help, /contact to start a conversation</samp><br>
+<samp>cwd: /home/gokul/relevantz/aipo</samp>
 
-⏺ Read(~/gokul/profile.md)
-  ⎿  Read 3.5 years of history
+</td></tr></table>
 
-⏺ Gokul is an AI Engineer at Relevantz, in the AI practice team.
-  Started in full-stack, now builds agentic systems, knowledge graphs
-  and enterprise RAG with client teams.
+$\color{#999999}{\texttt{❯}}$ <samp>who is gokul? keep it short, they're busy</samp>
 
-  • Based in:  Chennai, India
-  • Stack:     LangGraph + MCP · Neo4j · LlamaIndex · Bedrock
-  • Shipped:   PHP → NestJS modernization of a 500+ API SaaS,
-               done in about 6 months against a plan of about a year
-  • Awards:    VibeCheck AI, RDevX Build Award 2026
-               SmartContext, 3rd Prize, RDevX Build 2025
-  • Tools:     Kiro · Cursor · Python · TypeScript
+$\color{#4EBA65}{\texttt{●}}$ <samp><b>Read</b>(~/gokul/profile.md)</samp><br>
+&nbsp; $\color{#999999}{\texttt{⎿}}$ <samp>Read <b>3.5 years</b> of history</samp>
 
-⏺ Update Todos
-  ⎿  ☒ Last Rites         proves a "dead" endpoint is safe to delete
-     ☒ Docs Drift Fixer   overnight agents that keep docs true to code
-     ☒ Deadline CI        unit tests for time, on QNX
-     ☒ KnowShip           don't ship code you don't understand
-     ☐ Recall             product recalls for wrong agent memories
-     ☐ Same Page          an AI agent that makes the hard phone call
-     ☐ Kuleshov           video editing for coding agents
+$\color{#4EBA65}{\texttt{●}}$ <samp>Gokul is an</samp> $\color{#D97757}{\texttt{𝙰𝙸 𝙴𝚗𝚐𝚒𝚗𝚎𝚎𝚛}}$ <samp>at</samp> $\color{#D97757}{\texttt{𝚁𝚎𝚕𝚎𝚟𝚊𝚗𝚝𝚣}}$<samp>, in the AI practice team. Started in full-stack, now builds agentic systems, knowledge graphs and enterprise RAG with client teams.</samp>
 
-⏺ Reach him at gokuljawahar@zohomail.in
+&nbsp; $\color{#D97757}{\texttt{•}}$ <samp><b>Based in:</b> Chennai, India</samp><br>
+&nbsp; $\color{#D97757}{\texttt{•}}$ <samp><b>Stack:</b> LangGraph + MCP · Neo4j · LlamaIndex · Bedrock</samp><br>
+&nbsp; $\color{#D97757}{\texttt{•}}$ <samp><b>Shipped:</b> PHP → NestJS modernization of a 500+ API SaaS, in about 6 months against a planned year</samp><br>
+&nbsp; $\color{#D97757}{\texttt{•}}$ <samp><b>Awards:</b> VibeCheck AI, RDevX Build Award 2026 · SmartContext, 3rd Prize, RDevX Build 2025</samp><br>
+&nbsp; $\color{#D97757}{\texttt{•}}$ <samp><b>Tools:</b> Kiro · Cursor · Python · TypeScript</samp>
 
-✻ Shipping the next build…
+$\color{#4EBA65}{\texttt{●}}$ <samp><b>Update Todos</b></samp><br>
+&nbsp; $\color{#4EBA65}{\texttt{☒}}$ <samp><del>Last Rites</del> proves a "dead" endpoint is safe to delete</samp><br>
+&nbsp; $\color{#4EBA65}{\texttt{☒}}$ <samp><del>Docs Drift Fixer</del> overnight agents that keep docs true to code</samp><br>
+&nbsp; $\color{#4EBA65}{\texttt{☒}}$ <samp><del>Deadline CI</del> unit tests for time, on QNX</samp><br>
+&nbsp; $\color{#4EBA65}{\texttt{☒}}$ <samp><del>KnowShip</del> don't ship code you don't understand</samp><br>
+&nbsp; $\color{#D97757}{\texttt{☐}}$ <samp><b>Recall</b> product recalls for wrong agent memories</samp><br>
+&nbsp; $\color{#D97757}{\texttt{☐}}$ <samp><b>Same Page</b> an AI agent that makes the hard phone call</samp><br>
+&nbsp; $\color{#D97757}{\texttt{☐}}$ <samp><b>Kuleshov</b> video editing for coding agents</samp>
 
-> /contact gokul --about "agentic AI"
-```
+$\color{#4EBA65}{\texttt{●}}$ <samp>Reach him at</samp> [<samp>gokuljawahar@zohomail.in</samp>](mailto:gokuljawahar@zohomail.in)
+
+$\color{#D97757}{\texttt{✻ 𝚂𝚑𝚒𝚙𝚙𝚒𝚗𝚐 𝚝𝚑𝚎 𝚗𝚎𝚡𝚝 𝚋𝚞𝚒𝚕𝚍…}}$
+
+<table><tr><td>
+
+$\color{#999999}{\texttt{❯}}$ <samp>/contact gokul --about "agentic AI"</samp>
+
+</td></tr></table>
 
 <p align="center">
 <a href="https://gokul-jawahar.replit.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1f2937?style=for-the-badge" /></a>

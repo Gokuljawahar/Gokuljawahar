@@ -7,9 +7,7 @@ $\color{#4EBA65}{\texttt{gokul@chennai}}$<samp>:~<span>$</span> uptime</samp><br
 
 </td></tr></table>
 
-$\color{#999999}{\texttt{❯}}$ <samp>who is gokul? keep it short, they're busy</samp>
-
-$\color{#4EBA65}{\texttt{●}}$ <samp><b>Read</b>(~/gokul/profile.md)</samp>
+$\color{#4EBA65}{\texttt{gokul@chennai}}$<samp>:~<span>$</span> whoami</samp>
 
 $\color{#4EBA65}{\texttt{●}}$ <samp>Gokul is an</samp> $\color{#D97757}{\texttt{𝙰𝙸 𝙴𝚗𝚐𝚒𝚗𝚎𝚎𝚛}}$ <samp>at</samp> $\color{#D97757}{\texttt{𝚁𝚎𝚕𝚎𝚟𝚊𝚗𝚝𝚣}}$<samp>, in the AI practice team. Started in full-stack, now builds agentic systems, knowledge graphs and enterprise RAG with client teams.</samp>
 
@@ -19,7 +17,7 @@ $\color{#4EBA65}{\texttt{●}}$ <samp>Gokul is an</samp> $\color{#D97757}{\textt
 &nbsp; $\color{#D97757}{\texttt{•}}$ <samp><b>Awards:</b> VibeCheck AI, RDevX Build Award 2026 · SmartContext, 3rd Prize, RDevX Build 2025</samp><br>
 &nbsp; $\color{#D97757}{\texttt{•}}$ <samp><b>Tools:</b> Kiro · Cursor · Python · TypeScript</samp>
 
-$\color{#4EBA65}{\texttt{●}}$ <samp><b>Update Todos</b></samp><br>
+$\color{#4EBA65}{\texttt{gokul@chennai}}$<samp>:~<span>$</span> ls ~/builds</samp><br>
 &nbsp; $\color{#4EBA65}{\texttt{☒}}$ <samp><del>Last Rites</del> proves a "dead" endpoint is safe to delete</samp><br>
 &nbsp; $\color{#4EBA65}{\texttt{☒}}$ <samp><del>Docs Drift Fixer</del> overnight agents that keep docs true to code</samp><br>
 &nbsp; $\color{#4EBA65}{\texttt{☒}}$ <samp><del>Deadline CI</del> unit tests for time, on QNX</samp><br>
@@ -30,11 +28,9 @@ $\color{#4EBA65}{\texttt{●}}$ <samp><b>Update Todos</b></samp><br>
 
 $\color{#4EBA65}{\texttt{●}}$ <samp>Reach him at</samp> [<samp>gokuljawahar@zohomail.in</samp>](mailto:gokuljawahar@zohomail.in)
 
-$\color{#D97757}{\texttt{✻ 𝚂𝚑𝚒𝚙𝚙𝚒𝚗𝚐 𝚝𝚑𝚎 𝚗𝚎𝚡𝚝 𝚋𝚞𝚒𝚕𝚍…}}$
-
 <table><tr><td>
 
-$\color{#999999}{\texttt{❯}}$ <samp>/contact gokul --about "agentic AI"</samp>
+$\color{#4EBA65}{\texttt{gokul@chennai}}$<samp>:~<span>$</span> mail gokul -s "agentic AI"</samp>
 
 </td></tr></table>
 

@@ -35,7 +35,7 @@ $\color{#4EBA65}{\texttt{gokul@chennai}}$<samp>:~<span>$</span> mail gokul -s "a
 </td></tr></table>
 
 <p align="center">
-<a href="https://gokul-jawahar.replit.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1f2937?style=for-the-badge" /></a>
+<a href="https://gokuljawahar.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-1f2937?style=for-the-badge" /></a>
 <a href="https://www.linkedin.com/in/gokul-jawahar-dev/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:gokuljawahar@zohomail.in"><img alt="Email" src="https://img.shields.io/badge/Email-E42527?style=for-the-badge&logo=zoho&logoColor=white" /></a>
 <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Gokuljawahar&color=36BCF7&style=for-the-badge&label=Profile+Views" />

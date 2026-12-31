@@ -9,8 +9,7 @@ $\color{#4EBA65}{\texttt{gokul@chennai}}$<samp>:~<span>$</span> uptime</samp><br
 
 $\color{#999999}{\texttt{❯}}$ <samp>who is gokul? keep it short, they're busy</samp>
 
-$\color{#4EBA65}{\texttt{●}}$ <samp><b>Read</b>(~/gokul/profile.md)</samp><br>
-&nbsp; $\color{#999999}{\texttt{⎿}}$ <samp>Read <b>3.5 years</b> of history</samp>
+$\color{#4EBA65}{\texttt{●}}$ <samp><b>Read</b>(~/gokul/profile.md)</samp>
 
 $\color{#4EBA65}{\texttt{●}}$ <samp>Gokul is an</samp> $\color{#D97757}{\texttt{𝙰𝙸 𝙴𝚗𝚐𝚒𝚗𝚎𝚎𝚛}}$ <samp>at</samp> $\color{#D97757}{\texttt{𝚁𝚎𝚕𝚎𝚟𝚊𝚗𝚝𝚣}}$<samp>, in the AI practice team. Started in full-stack, now builds agentic systems, knowledge graphs and enterprise RAG with client teams.</samp>
 

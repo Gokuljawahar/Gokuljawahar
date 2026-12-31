@@ -2,10 +2,8 @@
 
 <table><tr><td>
 
-$\color{#D97757}{\texttt{✻}}$ <samp>Welcome to</samp> $\color{#D97757}{\texttt{𝚐𝚘𝚔𝚞𝚕.𝚌𝚘𝚍𝚎}}$<samp>!</samp>
-
-<samp>/help for help, /contact to start a conversation</samp><br>
-<samp>cwd: /home/gokul/relevantz/aipo</samp>
+$\color{#4EBA65}{\texttt{gokul@chennai}}$<samp>:~<span>$</span> uptime</samp><br>
+<samp>up <b>3.5 years</b>, <b>14</b> hackathon builds shipped, <b>6</b> in progress</samp>
 
 </td></tr></table>
 
